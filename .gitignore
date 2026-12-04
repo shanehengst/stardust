@@ -5,6 +5,14 @@ df_*.csv
 *.pdf
 *.png
 
+# Curated figure snapshots that should be versioned
+!results/
+!results/**/
+!results/Stardust_scenarios/*.pdf
+!results/Stardust_scenarios/*.png
+!results/Fomalhaut_v57/*.pdf
+!results/Fomalhaut_v57/*.png
+
 # macOS metadata
 .DS_Store
 

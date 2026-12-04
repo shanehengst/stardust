@@ -191,7 +191,7 @@ thr = np.linspace(0,pi,36000)  #angle space for radial function
 #-----------------------------------------------------------------#
 
 #Constant Input parameters for Outer belt
-q = 3.5              #Exponent of the grain size distribution [-] | q = 3.5 steady state collisional cascade
+q = 3.5              #Exponent of the grain size distribution [-] | q = 3.5 steady state collisional cascade. In chain-style notation often used elsewhere, q = p + 1.
 dfrac = 10           #Mass of grains [Earth mass x 10**-3]
 smin_r = 0.01        #Minimum grain size [microns]
 smax_r = 3000        #Maximum grain size [microns]

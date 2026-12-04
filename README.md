@@ -13,6 +13,15 @@ A Python code for modelling the thermal emission and spectral energy distributio
 
 The `stardust/` package contains all the underlying functions as importable modules.
 
+## Exponent notation used across repositories
+
+Some companion analysis workflows (e.g. MCMC scenario/revision runs) internally sample a chain exponent often labeled `q` in legacy variable names, but physically this corresponds to:
+
+- $dN/d\ln s \propto s^{-p}$ (chain exponent), and
+- $dN/ds \propto s^{-q}$ with $q = p + 1$.
+
+When comparing results between scripts, interpret reported literature-style $q$ using $q=p+1$ even if code variables still use the name `q`.
+
 ## Default model configuration
 
 Out of the box, `Stardust_base_code.py` is configured for a **Sun-like (G2V) host star** with a fiducial debris belt. These values are set near the top of the driver script and can be edited freely.
