@@ -140,13 +140,13 @@ On first run the Mie grid computation may take several minutes. Subsequent runs 
 
 ## Citation
 
-If you use this code in your research please cite (to be submitted):
+If you use this code in your research please cite (accepted for publication, December 2026):
 
 ```bibtex
 @ARTICLE{Hengst_stardust,
        author = {{Hengst}, Shane and {Pearce}, Tim and {Marshall}, Jonty and {Sommer}, Max and {Horner}, Jonti and {Marsden}, Stephen},
         title = "{Stardust: a debris disc thermal emission and radiative-transfer modelling code}",
-      journal = {to be submitted},
+      journal = {\mnras},
          year = 2026,
 }
 ```
