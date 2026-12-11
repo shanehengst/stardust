@@ -1,6 +1,6 @@
 # Stardust
 
-A Python code for modelling the thermal emission and spectral energy distribution (SED) of debris discs around main-sequence stars. It includes grain dynamics (radiation pressure + Poynting-Robertson drag), size distribution evolution, and Mie theory calculations for dust opacity and scattering.
+A Python code for modelling the thermal emission and spectral energy distribution (SED) of debris discs around main-sequence stars. It includes grain dynamics (radiation pressure + Poynting-Robertson drag), size distribution evolution, collisional grooming, and Mie theory calculations for dust opacity and scattering.
 
 ## Overview
 
