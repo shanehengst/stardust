@@ -144,7 +144,7 @@ If you use this code in your research please cite (accepted for publication, Dec
 
 ```bibtex
 @ARTICLE{Hengst_stardust,
-       author = {{Hengst}, Shane and {Pearce}, Tim and {Marshall}, Jonty and {Sommer}, Max and {Horner}, Jonti and {Marsden}, Stephen},
+       author = {{Hengst}, Shane and {Pearce}, Tim and {Marshall}, Jonty and {Horner}, Jonti and {Marsden}, Stephen},
         title = "{Stardust: a debris disc thermal emission and radiative-transfer modelling code}",
       journal = {\mnras, accepted},
          year = 2026,
